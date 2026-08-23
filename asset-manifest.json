@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/mualalghfrannn-gif/albasha-store-react/settings/pages/static/css/main.984ed08a.css",
+    "main.js": "/mualalghfrannn-gif/albasha-store-react/settings/pages/static/js/main.c9253143.js",
+    "static/js/453.2f45371d.chunk.js": "/mualalghfrannn-gif/albasha-store-react/settings/pages/static/js/453.2f45371d.chunk.js",
+    "static/media/muhamed.jpg": "/mualalghfrannn-gif/albasha-store-react/settings/pages/static/media/muhamed.b20cd32f2926cee1bb4e.jpg",
+    "static/media/banner_Hero2.jpg": "/mualalghfrannn-gif/albasha-store-react/settings/pages/static/media/banner_Hero2.e985564b163f3636380e.jpg",
+    "static/media/banner_Hero1.jpg": "/mualalghfrannn-gif/albasha-store-react/settings/pages/static/media/banner_Hero1.fa327040b109f651c3eb.jpg",
+    "static/media/banner_Hero3.jpg": "/mualalghfrannn-gif/albasha-store-react/settings/pages/static/media/banner_Hero3.3f641188d69797d5e821.jpg",
+    "index.html": "/mualalghfrannn-gif/albasha-store-react/settings/pages/index.html",
+    "main.984ed08a.css.map": "/mualalghfrannn-gif/albasha-store-react/settings/pages/static/css/main.984ed08a.css.map",
+    "main.c9253143.js.map": "/mualalghfrannn-gif/albasha-store-react/settings/pages/static/js/main.c9253143.js.map",
+    "453.2f45371d.chunk.js.map": "/mualalghfrannn-gif/albasha-store-react/settings/pages/static/js/453.2f45371d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.984ed08a.css",
+    "static/js/main.c9253143.js"
+  ]
+}
